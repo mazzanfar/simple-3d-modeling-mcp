@@ -40,8 +40,8 @@
     "openscad-wasm": "^0.0.4",
     "three": "^0.183.2",
     "upng-js": "^2.1.0",
-    "ws": "^8.21.0",
-    "zod": "^4.3.6"
+    "ws": "^8.23.0",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
